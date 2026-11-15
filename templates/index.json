@@ -44,38 +44,6 @@
             "button_text_color": "#ffffff"
           }
         },
-        "banner_m6": {
-          "type": "banner",
-          "settings": {
-            "image": "shopify://shop_images/banner-M6-desktop.png",
-            "mobile_image": "shopify://shop_images/banner-M6-mobile.png",
-            "product_image_size": 76,
-            "visible_from": "",
-            "show_countdown": true,
-            "target_date": "2026-07-31",
-            "hide_when_expired": false,
-            "expired_message": "Disponible dès maintenant",
-            "subheading": "SORTIE LE 31 JUILLET 2026",
-            "title": "STORM EMERALDA M6",
-            "heading_tag": "h0",
-            "content": "<p>Le display japonais de l'extension Storm Emeralda : 30 boosters de 5 cartes, menés par Méga-Rayquaza ex.</p>",
-            "button_text": "Voir le display M6",
-            "button_url": "shopify://products/display-m6-storm-emeralda-japonais",
-            "promo_product": "display-m6-storm-emeralda-japonais",
-            "mobile_text_position": "place-self-center text-center",
-            "desktop_text_position": "sm:place-self-center-start sm:text-start",
-            "background": "#0f2a24",
-            "background_gradient": "",
-            "text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 15,
-            "countdown_background": "#000000",
-            "countdown_opacity": 30,
-            "countdown_text_color": "#ffffff",
-            "button_background": "#002d78",
-            "button_text_color": "#ffffff"
-          }
-        },
         "banner_op17": {
           "type": "banner",
           "settings": {
@@ -173,7 +141,6 @@
       },
       "block_order": [
         "banner_30_ans",
-        "banner_m6",
         "banner_op17",
         "banner_csv10c",
         "banner_promo_accessoires"
@@ -362,6 +329,7 @@
         "collection": "pokemon-chinois",
         "products": [
           "display-30th-celebration-chinois",
+          "display-gem-pack-vol-7-chinois",
           "display-csv10c-chasing-glory-chinois",
           "display-csv9-5c-terastal-gathering-chinois",
           "tripack-csv10c-chasing-glory-chinois"
