@@ -299,8 +299,20 @@
     "collection_japonais": {
       "type": "featured-collection",
       "settings": {
-        "collection": "pokemon-japonais",
-        "products": [],
+        "collection": "",
+        "products": [
+          "display-gem-pack-vol-7-chinois",
+          "display-30th-celebration-chinois",
+          "display-30th-celebration-m6a-japonais",
+          "display-m6-storm-emeralda-japonais",
+          "classeur-360-cartes-zip-premium",
+          "classeur-360-toploader-zip-premium",
+          "classeur-480-cartes-zip-premium",
+          "classeur-480-toploader-zip-premium",
+          "paquet-de-100-sleeves-classique",
+          "paquet-de-50-sleeves-premium",
+          "paquet-de-100-toploader-premium"
+        ],
         "full_width": false,
         "stack_products": false,
         "show_progress_bar": false,
