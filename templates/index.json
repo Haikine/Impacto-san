@@ -301,6 +301,7 @@
       "settings": {
         "collection": "",
         "products": [
+          "display-aura-seeker-m7-japonais",
           "display-gem-pack-vol-7-chinois",
           "display-30th-celebration-chinois",
           "display-30th-celebration-m6a-japonais",
@@ -342,7 +343,11 @@
       "type": "featured-collection",
       "settings": {
         "collection": "pokemon-japonais",
-        "products": [],
+        "products": [
+          "display-aura-seeker-m7-japonais",
+          "display-m6-storm-emeralda-japonais",
+          "display-30th-celebration-m6a-japonais"
+        ],
         "full_width": false,
         "stack_products": false,
         "show_progress_bar": false,
